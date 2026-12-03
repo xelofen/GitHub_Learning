@@ -5,3 +5,15 @@ try:
     divide(100,10)
 except ZeroDivisionError:
     print("you can't divide any number to (0)")
+
+class Mobile:
+    def __init__(self,color,price,count):
+        self.color = color
+        self.price = int(price)
+        self.count = int(count)
+
+    def count_price(self):
+        print("Total price is :",self.price * self.count)
+
+info = Mobile("Black",2000,2)
+info.count_price()
