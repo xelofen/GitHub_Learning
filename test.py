@@ -7,3 +7,4 @@ name = "Hossein"
 print(f"My name is {name}")
 print("Hello")
 print("Hi")
+print("Miu")
